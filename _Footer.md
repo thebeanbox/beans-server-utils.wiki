@@ -1,1 +1,1 @@
-**(BSU is currently not finished so expect sudden changes)**
+BSU is currently not finished so expect sudden changes
