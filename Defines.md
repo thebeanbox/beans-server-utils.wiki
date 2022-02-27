@@ -1,0 +1,1 @@
+All defined vars can be found in [lua/bsu/defines.lua](https://github.com/Bonyoze/BSU/blob/main/lua/bsu/defines.lua)
