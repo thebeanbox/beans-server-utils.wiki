@@ -21,6 +21,7 @@
 |PRIV_SENT|Allow/Restrict spawning in certain scripted entities
 |PRIV_SWEP|Allow/Restrict spawning in and picking up certain scripted weapons
 |PRIV_TOOL|Allow/Restrict the usage of certain tools
+|PRIV_CMD|Allow/Restrict the usage of certain BSU commands
 
 ### Prop Protection Grants
 
