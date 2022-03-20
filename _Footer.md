@@ -1,1 +1,1 @@
-BSU is currently not finished so expect sudden changes
+BSU is currently not finished so it is ideal to not use this on your server just yet
