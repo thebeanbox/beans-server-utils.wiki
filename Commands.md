@@ -1,1 +1,1 @@
-**(currently not fully implemented)**
+**implemented (page is a WIP)**
